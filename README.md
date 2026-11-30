@@ -4,6 +4,8 @@
 
 *#BuildHybridAI 2026 entry, Web / Chrome track. Made by Lexcore Enterprises Pvt Ltd (Cortina Lab).*
 
+**Live:** https://lexcore-hybrid-ai.web.app (Firebase Hosting). The hosted build has no App Check debug token, so the cloud path needs App Check to be configured on the production key. On-device mode runs in Chrome with Gemini Nano.
+
 ---
 
 ## Why
